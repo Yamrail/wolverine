@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/yr-ingest-cb",
+    "crates/yr-atg-media-core",
+    "crates/yr-wolverine-web",
+    "crates/yr-wolverine-gate",
+    "crates/yr-wolverine-cctv-pipe",
+    "crates/yr-wolverine-router",
+    "crates/yr-recomputable-stream",
+]
+
+[workspace.package]
+version = "0.5.0-rc.1"
+edition = "2021"
+license = "Apache-2.0"
+
+[profile.release]
+overflow-checks = true
+debug = false
+
+[profile.dev]
+overflow-checks = true

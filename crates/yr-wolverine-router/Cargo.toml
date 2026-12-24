@@ -1,0 +1,12 @@
+[package]
+name = "yr-wolverine-router"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+yr-ingest-cb = { path = "../yr-ingest-cb" }
+yr-atg-media-core = { path = "../yr-atg-media-core" }
+yr-wolverine-web = { path = "../yr-wolverine-web" }
+yr-wolverine-gate = { path = "../yr-wolverine-gate" }
+yr-wolverine-cctv-pipe = { path = "../yr-wolverine-cctv-pipe" }

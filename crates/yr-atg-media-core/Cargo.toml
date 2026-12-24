@@ -1,0 +1,15 @@
+[package]
+name = "yr-atg-media-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+audit_metrics = []
+
+[[bin]]
+name = "yr-atg-media-core"
+path = "src/main.rs"
+required-features = ["audit_metrics"]
+
+[dependencies]
